@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canteen Coupon - PT Mutu Gading Tekstil</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #e6f3ff;
+        }
+
+        .header {
+            background-color: #1a8cff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .top-info {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .title {
+            font-size: 40px;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .title .date {
+            color: red;
+        }
+
+        .title .total {
+            color: red;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 22px;
+        }
+
+        table td {
+            border: 1px solid #000;
+            padding: 10px;
+        }
+
+        .label {
+            background-color: #66d0ff;
+            width: 20%;
+        }
+
+        .shift-table {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .shift-table td {
+            padding: 10px;
+        }
+
+        .shift-number {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        PT MUTU GADING TEKSTIL<br>
+        <small>Menu : Canteen Coupon - Entry By Canteen</small>
+    </div>
+
+    <div class="top-info">
+        <h2 id="time"></h2>
+        <p id="today"></p>
+    </div>
+
+    <script>
+        function updateTime() {
+            const now = new Date();
+            document.getElementById("time").innerHTML = now.toLocaleTimeString();
+            document.getElementById("today").innerHTML = now.toDateString();
+        }
+        setInterval(updateTime, 1000);
+        updateTime();
+    </script>
+
+    <div class="title">
+        TANGGAL KUPON <span class="date">2025-11-27</span> TOTAL <span class="total">883</span>
+    </div>
+
+    <div class="container">
+        <table>
+            <tr>
+                <td class="label">NIK</td>
+                <td colspan="3"><input type="text" style="width: 100%; font-size: 20px; padding: 5px;"></td>
+            </tr>
+            <tr>
+                <td class="label">NAMA</td>
+                <td colspan="3"></td>
+            </tr>
+            <tr>
+                <td class="label">DEPARTEMEN</td>
+                <td colspan="3"></td>
+            </tr>
+            <tr>
+                <td class="label">JADWAL JAM ISTIRAHAT</td>
+                <td colspan="3"></td>
+            </tr>
+            <tr>
+                <td class="label">AKTUAL JAM ISTIRAHAT</td>
+                <td colspan="3"></td>
+            </tr>
+        </table>
+
+        <table class="shift-table" border="1">
+            <tr>
+                <td>BREAK SHIFT I<br><span class="shift-number">383</span></td>
+                <td>BREAK SHIFT GS<br><span class="shift-number">200</span></td>
+                <td>BREAK SHIFT II<br><span class="shift-number">298</span></td>
+                <td>BREAK SHIFT III<br><span class="shift-number">0</span></td>
+                <td>DILUAR JADWAL<br><span class="shift-number">2</span></td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
